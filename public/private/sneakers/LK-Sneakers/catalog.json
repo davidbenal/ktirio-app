@@ -1,0 +1,26 @@
+[
+  {
+    "id": "sneaker-001",
+    "name": "Adidas Samba Jane Black White Gum",
+    "displayImage": "tenis-adidas-samba-jane-black-white-gum-preto.png",
+    "brand": "LK Sneakers"
+  },
+  {
+    "id": "sneaker-002",
+    "name": "New Balance 9060 Bisque Sea",
+    "displayImage": "tenis-new-balance-9060-bisque-sea.png",
+    "brand": "LK Sneakers"
+  },
+  {
+    "id": "sneaker-003",
+    "name": "Nike Dunk Low Stranger Things Phantom",
+    "displayImage": "tenis-nike-dunk-low-stranger-things-phantom-branco.png",
+    "brand": "LK Sneakers"
+  },
+  {
+    "id": "sneaker-004",
+    "name": "Nike Moon Shoe SP Jacquemus University",
+    "displayImage": "tenis-nike-moon-shoe-sp-jacquemus-university.png",
+    "brand": "LK Sneakers"
+  }
+]

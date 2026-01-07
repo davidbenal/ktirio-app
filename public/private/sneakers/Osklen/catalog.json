@@ -1,0 +1,56 @@
+[
+  {
+    "id": "sneaker-001",
+    "name": "Babouche Vidigal Pirarucu Off White",
+    "displayImage": "babouche-vidigal-pirarucu-off-white.png",
+    "brand": "Osklen"
+  },
+  {
+    "id": "sneaker-002",
+    "name": "Mule Soho Onca Bege",
+    "displayImage": "mule-soho-onca-bege.png",
+    "brand": "Osklen"
+  },
+  {
+    "id": "sneaker-003",
+    "name": "Mule Tresse Juta Masc Natural",
+    "displayImage": "mule-tresse-juta-masc-natural.png",
+    "brand": "Osklen"
+  },
+  {
+    "id": "sneaker-004",
+    "name": "Pirarucu AG Sneaker M Verde Forest",
+    "displayImage": "pirarucu-ag-sneaker-m-verde-forest.png",
+    "brand": "Osklen"
+  },
+  {
+    "id": "sneaker-005",
+    "name": "Sandalia Soho Resort Marrom",
+    "displayImage": "sandalia-soho-resort-marrom.png",
+    "brand": "Osklen"
+  },
+  {
+    "id": "sneaker-006",
+    "name": "Tenis Hybrid Chelsea Pirarucu",
+    "displayImage": "tenis-hybrid-chelsea-pirarucu.png",
+    "brand": "Osklen"
+  },
+  {
+    "id": "sneaker-007",
+    "name": "Tenis Trail TRKK Masc Branco",
+    "displayImage": "tenis-trail-trkk-masc-branco.png",
+    "brand": "Osklen"
+  },
+  {
+    "id": "sneaker-008",
+    "name": "Tenis Trail TRKK Masc Preto",
+    "displayImage": "tenis-trail-trkk-masc-preto.png",
+    "brand": "Osklen"
+  },
+  {
+    "id": "sneaker-009",
+    "name": "Tenis Trail TRKK Masc Verde",
+    "displayImage": "tenis-trail-trkk-masc-verde.png",
+    "brand": "Osklen"
+  }
+]

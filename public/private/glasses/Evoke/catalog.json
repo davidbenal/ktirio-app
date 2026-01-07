@@ -1,0 +1,57 @@
+[
+  {
+    "id": "glasses-001",
+    "name": "Evoke For You DS105 G02 Crystal Brown Green",
+    "displayImage": "oculos-de-sol-evoke-crystal-brown-green.png",
+    "brand": "Evoke",
+    "measurements": {
+      "aro": 49,
+      "ponte": 22,
+      "haste": 145
+    }
+  },
+  {
+    "id": "glasses-002",
+    "name": "Evoke Sandstorm 01B Matte Brown Brown Total",
+    "displayImage": "oculos-de-sol-evoke-sandstorm-matte-brown-brown.png",
+    "brand": "Evoke",
+    "measurements": {
+      "aro": 50,
+      "ponte": 21,
+      "haste": 145
+    }
+  },
+  {
+    "id": "glasses-003",
+    "name": "Evoke For You DS95 G11 Matte Turtle Brown",
+    "displayImage": "oculos-de-sol-evoke-for-you-matte-turtle-brown.png",
+    "brand": "Evoke",
+    "measurements": {
+      "aro": 61,
+      "ponte": 11,
+      "haste": 145
+    }
+  },
+  {
+    "id": "glasses-004",
+    "name": "Evoke Lodown R02 Crystal Lilac Gold Lilac Gradient",
+    "displayImage": "oculos-de-sol-evoke-lodown.png",
+    "brand": "Evoke",
+    "measurements": {
+      "aro": 47,
+      "ponte": 23,
+      "haste": 142
+    }
+  },
+  {
+    "id": "glasses-005",
+    "name": "Evoke Futurah BD08 White Blue Mango Brown Gradient",
+    "displayImage": "oculos-de-sol-evoke-futurah.png",
+    "brand": "Evoke",
+    "measurements": {
+      "aro": 144,
+      "ponte": 10,
+      "haste": 132
+    }
+  }
+]

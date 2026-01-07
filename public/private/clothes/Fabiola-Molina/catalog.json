@@ -1,0 +1,26 @@
+[
+  {
+    "id": "roupa-1",
+    "name": "conjunto baagy em linho encerado",
+    "displayImage": "Clothes/bermuda-de-natacao.png",
+    "aiImage": "ClothesIA/bermuda-de-natacao.png",
+    "category": "Conjuntos",
+    "gender": "masculino"
+  },
+  {
+    "id": "roupa-2",
+    "name": "conjunto fluida em viscose",
+    "displayImage": "Clothes/maio-de-natacao-bela-alcas-em-x.png",
+    "aiImage": "ClothesIA/maio-de-natacao-bela-alcas-em-x.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+  {
+    "id": "roupa-3",
+    "name": "paleto completo social em viscolinho",
+    "displayImage": "Clothes/traje-de-natacao-infantil-para-competicao.png",
+    "aiImage": "ClothesIA/traje-de-natacao-infantil-para-competicao.png",
+    "category": "Conjuntos",
+    "gender": "masculino"
+  }
+]

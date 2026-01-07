@@ -1,0 +1,76 @@
+[
+  {
+    "id": "furniture-001",
+    "name": "Comoda Solteiro Retro 4 Gavetas",
+    "displayImage": "comoda-solteiro-retro-4-gavetas.png",
+    "brand": "Demo",
+    "category": "bedroom",
+    "dimensions": {
+      "width": 82,
+      "height": 101,
+      "depth": 41
+    }
+  },
+  {
+    "id": "furniture-002",
+    "name": "Geladeira Brastemp French Frost Free",
+    "displayImage": "geladeira-brastemp-french-frost-free.png",
+    "brand": "Demo",
+    "category": "kitchen",
+    "dimensions": {
+      "width": 84,
+      "height": 186,
+      "depth": 79
+    }
+  },
+  {
+    "id": "furniture-003",
+    "name": "Geladeira Brastemp Frost Free Duplex",
+    "displayImage": "geladeira-brastemp--frost-free-duplex.png",
+    "brand": "Demo",
+    "category": "kitchen",
+    "dimensions": {
+      "width": 62,
+      "height": 176,
+      "depth": 76
+    }
+  },
+  {
+    "id": "furniture-004",
+    "name": "Geladeira TCL Multidoor Frost Free Twin",
+    "displayImage": "geladeira-tcl-multidoor-frost-free-twin.png",
+    "brand": "Demo",
+    "category": "kitchen",
+    "dimensions": {
+      "width": 91,
+      "height": 191,
+      "depth": 69
+    }
+  },
+  {
+    "id": "furniture-005",
+    "name": "Poltrona Tecido Compose Linho Cru e Marrom Terracota",
+    "displayImage": "poltrona-tecido-compose-linho-cru-e-marrom-terracota.png",
+    "brand": "Demo",
+    "category": "living",
+    "dimensions": {
+      "width": 85,
+      "height": 88,
+      "depth": 85
+    }
+  },
+  {
+    "id": "furniture-006",
+    "name": "Sofa 3 Lugares Beny Base de Madeira Linho Cru",
+    "displayImage": "sofa-3-lugares-beny-base-de-madeira-linho-cru.png",
+    "brand": "Demo",
+    "category": "living"
+  },
+  {
+    "id": "furniture-007",
+    "name": "Sofa Beny Viena com Almofadas",
+    "displayImage": "sofa-beny-viena-com-almofadas.png",
+    "brand": "Demo",
+    "category": "living"
+  }
+]

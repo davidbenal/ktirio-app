@@ -1,0 +1,20 @@
+[
+  {
+    "id": "glasses-001",
+    "name": "Óculos de Sol Balenciaga",
+    "displayImage": "oculos-de-sol-balenciaga.png",
+    "brand": "LK Sneakers"
+  },
+  {
+    "id": "glasses-002",
+    "name": "Óculos de Sol Balenciaga Preto",
+    "displayImage": "oculos-de-sol-balenciaga-preto.png",
+    "brand": "LK Sneakers"
+  },
+  {
+    "id": "glasses-003",
+    "name": "Óculos de Sol Jacquemus",
+    "displayImage": "oculos-de-sol-jacquemus.png",
+    "brand": "LK Sneakers"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "fuel-borboleta-preto-transparente",
+    "name": "Borboleta Preto Transparente",
+    "displayImage": "Glasses/oculos-de-sol-borboleta-preto-transparente.png",
+    "category": "Borboleta",
+    "gender": "feminino",
+    "measurements": {
+      "aro": 54,
+      "ponte": 20,
+      "haste": 150
+    }
+  },
+  {
+    "id": "fuel-borboleta-tartaruga-escuro",
+    "name": "Borboleta Tartaruga Escuro",
+    "displayImage": "Glasses/oculos-de-sol-borboleta-tartaruga-escuro-fuel.png",
+    "category": "Borboleta",
+    "gender": "feminino",
+    "measurements": {
+      "aro": 52,
+      "ponte": 18,
+      "haste": 142
+    }
+  },
+  {
+    "id": "fuel-geometrico-prata",
+    "name": "Geometrico Prata",
+    "displayImage": "Glasses/oculos-de-sol-geometrico-prata.png",
+    "category": "Geometrico",
+    "gender": "unissex",
+    "measurements": {
+      "aro": 54,
+      "ponte": 17,
+      "haste": 145
+    }
+  },
+  {
+    "id": "fuel-mascara-flamengo-rubro-negro",
+    "name": "Mascara Preto Fosco Flamengo Sou Rubro Negro",
+    "displayImage": "Glasses/oculos-de-sol-mascara-preto-fosco-flamengo-sou-rubro-negro.png",
+    "category": "Mascara",
+    "gender": "unissex",
+    "measurements": {
+      "aro": 145,
+      "ponte": 2,
+      "haste": 125
+    }
+  },
+  {
+    "id": "fuel-redondo-flamengo-mengo-paixao",
+    "name": "Redondo Preto Fosco Flamengo Mengo e Paixao",
+    "displayImage": "Glasses/oculos-de-sol-redondo-preto-fosco-flamengo-mengo-e-paixao.png",
+    "category": "Redondo",
+    "gender": "unissex",
+    "measurements": {
+      "aro": 53,
+      "ponte": 21,
+      "haste": 143
+    }
+  },
+  {
+    "id": "fuel-retangular-azul-flare",
+    "name": "Retangular Azul Fuel Flare",
+    "displayImage": "Glasses/oculos-de-sol-retangular-azul-fuel-flare.png",
+    "category": "Retangular",
+    "gender": "unissex",
+    "measurements": {
+      "aro": 50,
+      "ponte": 21,
+      "haste": 150
+    }
+  },
+  {
+    "id": "fuel-tartaruga-valho-nada",
+    "name": "Tartaruga Valho Nada",
+    "displayImage": "Glasses/oculos-de-sol-tartaruga-valho-nada.png",
+    "category": "Tartaruga",
+    "gender": "unissex",
+    "measurements": {
+      "aro": 54,
+      "ponte": 18,
+      "haste": 145
+    }
+  }
+]

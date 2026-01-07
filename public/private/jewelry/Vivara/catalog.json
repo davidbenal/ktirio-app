@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ring-001",
+    "name": "Anel Royale em Ouro Amarelo 18k com Diamantes",
+    "displayImage": "anel-royale-em-ouro-amarelo-18k-com-diamantes.png",
+    "subcategory": "rings"
+  },
+  {
+    "id": "earring-001",
+    "name": "Brinco Bold Collection V em Prata",
+    "displayImage": "brinco-bold-collection-v-em-prata.png",
+    "subcategory": "earrings"
+  },
+  {
+    "id": "necklace-001",
+    "name": "Colar Majesta em Ouro Amarelo 18k com Diamantes",
+    "displayImage": "colar-majesta-em-ouro-amarelo-18k-com-diamantes.png",
+    "subcategory": "necklaces"
+  },
+  {
+    "id": "necklace-002",
+    "name": "Colar Palace em Prata 925 e Ouro Amarelo 18k",
+    "displayImage": "colar-palace-em-prata-925-e-ouro-amarelo-18k.png",
+    "subcategory": "necklaces"
+  },
+  {
+    "id": "bracelet-001",
+    "name": "Pulseira Palace em Prata 925 e Ouro Amarelo 18k",
+    "displayImage": "pulseira-palece-em-prata-925-e-ouro-amarelo-18k.png",
+    "subcategory": "bracelets"
+  }
+]

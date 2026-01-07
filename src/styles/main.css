@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+}
+
+@layer utilities {
+  /* Mobile-safe viewport height - ajusta para barras de navegação do browser */
+  .h-screen-safe {
+    height: 100vh; /* Fallback para browsers antigos */
+    height: 100dvh; /* Dynamic viewport height - ajusta com barras do browser */
+  }
+
+  .min-h-screen-safe {
+    min-height: 100vh; /* Fallback */
+    min-height: 100dvh; /* Dynamic viewport height */
+  }
+
+  /* Fix para Safari iOS - previne scroll bounce */
+  .touch-none-safe {
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: none;
+  }
+
+  /* Container de celular para desktop */
+  .phone-container {
+    @apply w-full max-w-[430px] shadow-2xl;
+  }
+
+  /* No desktop, zoom reduz conteudo mas altura compensada mantem tela cheia */
+  @media (min-width: 1024px) {
+    .phone-container {
+      zoom: 1.2;
+      height: calc(100dvh / 1.2) !important; /* Compensa zoom: 83vh * 1.2 = 100vh visual */
+    }
+  }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "necklace-001",
+    "name": "Colar Ciclo",
+    "displayImage": "colar_ciclo.png",
+    "subcategory": "necklaces"
+  },
+  {
+    "id": "necklace-002",
+    "name": "Colar Letra T em Ouro",
+    "displayImage": "colar_letra_t_em_ouro.png",
+    "subcategory": "necklaces"
+  },
+  {
+    "id": "necklace-003",
+    "name": "Letra em Ouro Amarelo 18K",
+    "displayImage": "letra-em-ouro-amarelo-18k.png",
+    "subcategory": "necklaces"
+  },
+  {
+    "id": "earring-001",
+    "name": "Argolas Basic",
+    "displayImage": "argolasbasic.png",
+    "subcategory": "earrings"
+  },
+  {
+    "id": "earring-002",
+    "name": "Brinco Perolas Barrocas",
+    "displayImage": "brinco-perolas-barrocas.png",
+    "subcategory": "earrings"
+  },
+  {
+    "id": "earring-003",
+    "name": "Ear Hook Facetado em Ouro 18K",
+    "displayImage": "ear-hook-facetado-em-ouro-18k.png",
+    "subcategory": "earrings"
+  },
+  {
+    "id": "ring-001",
+    "name": "Anel Liz",
+    "displayImage": "anel_liz.png",
+    "subcategory": "rings"
+  },
+  {
+    "id": "bracelet-001",
+    "name": "Bracelete Facetado em Ouro 18K",
+    "displayImage": "bracelete-facetado-em-ouro-18k.png",
+    "subcategory": "bracelets"
+  },
+  {
+    "id": "watch-001",
+    "name": "Relogio Automatico Dourado",
+    "displayImage": "relogio-automatico-dourado.png",
+    "subcategory": "watches"
+  },
+  {
+    "id": "watch-002",
+    "name": "Relogio Masculino Automatico Silicone",
+    "displayImage": "relogio-masculino-automatico-silicone.png",
+    "subcategory": "watches"
+  },
+  {
+    "id": "watch-003",
+    "name": "Relogio Masculino Seculus Azul",
+    "displayImage": "relogio-masculino-seculus-azul.png",
+    "subcategory": "watches"
+  }
+]

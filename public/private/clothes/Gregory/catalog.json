@@ -1,0 +1,42 @@
+[
+  {
+    "id": "roupa-1",
+    "name": "calca-reta-de-sarja-com-bordado-off-white",
+    "displayImage": "Clothes/calca-reta-de-sarja-com-bordado-off-white.png",
+    "aiImage": "ClothesIA/calca-reta-de-sarja-com-bordado-off-white.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+  {
+    "id": "roupa-2",
+    "name": "camiseta-texturuzada-com-botao-dourado-marinho",
+    "displayImage": "Clothes/camiseta-texturuzada-com-botao-dourado-marinho.png",
+    "aiImage": "ClothesIA/camiseta-texturuzada-com-botao-dourado-marinho.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+  {
+    "id": "roupa-3",
+    "name": "casaco-listrado-curto-com-debrum-azul",
+    "displayImage": "Clothes/casaco-listrado-curto-com-debrum-azul.png",
+    "aiImage": "ClothesIA/casaco-listrado-curto-com-debrum-azul.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+  {
+    "id": "roupa-4",
+    "name": "vestido-em-camadas-com-aviamento-marinho",
+    "displayImage": "Clothes/vestido-em-camadas-com-aviamento-marinho.png",
+    "aiImage": "ClothesIA/vestido-em-camadas-com-aviamento-marinho.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+    {
+    "id": "roupa-5",
+    "name": "vestido-tubo-com-faixa-bicolor-na-barra-preto",
+    "displayImage": "Clothes/vestido-tubo-com-faixa-bicolor-na-barra-preto.png",
+    "aiImage": "ClothesIA/vestido-tubo-com-faixa-bicolor-na-barra-preto.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  }
+]

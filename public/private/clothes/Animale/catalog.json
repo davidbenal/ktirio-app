@@ -1,0 +1,34 @@
+[
+  {
+    "id": "roupa-1",
+    "name": "Conjunto reto com fivelas",
+    "displayImage": "Clothes/camisa-voil-de-algodao-listrado-coral-concha.png",
+    "aiImage": "ClothesIA/camisa-voil-de-algodao-listrado-coral-concha-ia.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+  {
+    "id": "roupa-2",
+    "name": "Conjunto Cigarrete Marrom",
+    "displayImage": "Clothes/short-voil-de-algodao-listrado-coral-concha.png",
+    "aiImage": "ClothesIA/short-voil-de-algodao-listrado-coral-concha-ia.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+  {
+    "id": "roupa-3",
+    "name": "Conjunto listrado com brasão",
+    "displayImage": "Clothes/top-em-malha-de-tricot-com-detalha-em-no-vermelho.png",
+    "aiImage": "ClothesIA/saia-em-malha-de-tricot-pareo-vermelha-ia.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+  {
+    "id": "roupa-4",
+    "name": "Conjunto redondo dourado",
+    "displayImage": "Clothes/vestido-tule-midi-sem-alca-franzido-est-geo-paletine.png",
+    "aiImage": "ClothesIA/vestido-tule-midi-sem-alca-franzido-est-geo-paletine-ia.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  }
+]

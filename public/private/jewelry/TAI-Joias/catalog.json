@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ring-001",
+    "name": "Anel Liz",
+    "displayImage": "anel_liz.png",
+    "subcategory": "rings"
+  },
+  {
+    "id": "earring-001",
+    "name": "Argolas Basic",
+    "displayImage": "argolasbasic.png",
+    "subcategory": "earrings"
+  },
+  {
+    "id": "necklace-001",
+    "name": "Colar Ciclo",
+    "displayImage": "colar_ciclo.png",
+    "subcategory": "necklaces"
+  }
+]

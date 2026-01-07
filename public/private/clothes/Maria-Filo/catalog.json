@@ -1,0 +1,26 @@
+[
+  {
+    "id": "roupa-1",
+    "name": "Conjunto reto com fivelas",
+    "displayImage": "Clothes/calca-botoes-denin.png",
+    "aiImage": "ClothesIA/calca-botoes-denin-ia.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+  {
+    "id": "roupa-2",
+    "name": "Conjunto Cigarrete Marrom",
+    "displayImage": "Clothes/calca-pala-v-ggt-sunset.png",
+    "aiImage": "ClothesIA/calca-pala-v-ggt-sunset-ia.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+  {
+    "id": "roupa-3",
+    "name": "Conjunto listrado com brasão",
+    "displayImage": "Clothes/vestido-midi-estampa-petal-mini-est-petal-mini.png",
+    "aiImage": "ClothesIA/vestido-midi-estampa-petal-mini-est-petal-mini-ia.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  }
+]

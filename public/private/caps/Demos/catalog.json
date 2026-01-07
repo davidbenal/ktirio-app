@@ -1,0 +1,44 @@
+[
+  {
+    "id": "cap-001",
+    "name": "Fuel Checkered Azul",
+    "displayImage": "bone-azul-fuel-checkered.png",
+    "style": "trucker"
+  },
+  {
+    "id": "cap-002",
+    "name": "Fuel Skeleton Biker Preto",
+    "displayImage": "bone-preto-fuel-skeleton-biker.png",
+    "style": "trucker"
+  },
+  {
+    "id": "cap-003",
+    "name": "Fuel Your Ambicious",
+    "displayImage": "bone-fuel-uour-ambicious.png",
+    "style": "trucker"
+  },
+  {
+    "id": "cap-004",
+    "name": "Fuel Your Ambicious Verde",
+    "displayImage": "bone-verde-fuel-your-ambicious.png",
+    "style": "trucker"
+  },
+  {
+    "id": "cap-005",
+    "name": "Pralana Country Bull",
+    "displayImage": "chapeu-pralana-country-bull.png",
+    "style": "country"
+  },
+  {
+    "id": "cap-006",
+    "name": "Mundial Social LA",
+    "displayImage": "chapeu-mundial-social-la.png",
+    "style": "social"
+  },
+  {
+    "id": "cap-007",
+    "name": "Chapeu de Palha Peao",
+    "displayImage": "chapeu-de-palha-peão.png",
+    "style": "country"
+  }
+]

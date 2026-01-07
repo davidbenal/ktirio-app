@@ -1,0 +1,46 @@
+[
+  {
+    "id": "glasses-001",
+    "name": "Armacao para Oculos de Grau Dolomiti",
+    "displayImage": "armacao-para-oculos-de-grau-dolomiti.png",
+    "brand": "Mercadao dos Oculos",
+    "measurements": {
+      "aro": 55,
+      "ponte": 18,
+      "haste": 140
+    }
+  },
+  {
+    "id": "glasses-002",
+    "name": "Armacao para Oculos de Grau Mlux Ballgrif",
+    "displayImage": "armacao-para-oculos-de-grau-mlux-ballgrif.png",
+    "brand": "Mercadao dos Oculos",
+    "measurements": {
+      "aro": 58,
+      "ponte": 19,
+      "haste": 140
+    }
+  },
+  {
+    "id": "glasses-003",
+    "name": "Armacao para Oculos de Grau Dolomiti",
+    "displayImage": "armacao-para-oculos-de-grau-dolomiti-1.png",
+    "brand": "Mercadao dos Oculos",
+    "measurements": {
+      "aro": 57,
+      "ponte": 17,
+      "haste": 140
+    }
+  },
+  {
+    "id": "glasses-004",
+    "name": "RX Dolomiti TR90",
+    "displayImage": "rx-dolomiti-tr90.png",
+    "brand": "Mercadao dos Oculos",
+    "measurements": {
+      "aro": 49,
+      "ponte": 21,
+      "haste": 140
+    }
+  }
+]

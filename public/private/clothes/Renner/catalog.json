@@ -1,0 +1,34 @@
+[
+  {
+    "id": "roupa-1",
+    "name": "conjunto baagy em linho encerado",
+    "displayImage": "Clothes/conjunto-baagy-em-linho-encerado.png",
+    "aiImage": "ClothesIA/conjunto-baagy-em-linho-encerado.png",
+    "category": "Conjuntos",
+    "gender": "masculino"
+  },
+  {
+    "id": "roupa-2",
+    "name": "conjunto fluida em viscose",
+    "displayImage": "Clothes/conjunto-fluida-em-viscose-com-textura-floral-de-jacquard.png",
+    "aiImage": "ClothesIA/conjunto-fluida-em-viscose-com-textura-floral-de-jacquard.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+  {
+    "id": "roupa-3",
+    "name": "paleto completo social em viscolinho",
+    "displayImage": "Clothes/paleto-completo-social-em-viscolinho-com-meio-forro.png",
+    "aiImage": "ClothesIA/paleto-completo-social-em-viscolinho-com-meio-forro.png",
+    "category": "Conjuntos",
+    "gender": "masculino"
+  },
+  {
+    "id": "roupa-4",
+    "name": "conjunto em viscolinho com elastico",
+    "displayImage": "Clothes/short-em-viscolinho-com-elastico-no-cos-e-estampa-coqueiros.png",
+    "aiImage": "ClothesIA/short-em-viscolinho-com-elastico-no-cos-e-estampa-coqueiros.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  }
+]

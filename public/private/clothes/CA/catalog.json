@@ -1,0 +1,114 @@
+[
+  {
+    "id": "roupa-1",
+    "name": "Conjunto reto com fivelas",
+    "displayImage": "Clothes/bermuda-baggy-de-alfaiataria-com-pregas-preta.png",
+    "aiImage": "ClothesIA/bermuda-baggy-de-alfaiataria-com-pregas-preta-ia.png",
+    "category": "Conjuntos",
+    "gender": "masculino"
+  },
+  {
+    "id": "roupa-2",
+    "name": "Conjunto Cigarrete Marrom",
+    "displayImage": "Clothes/camiseta-comfort-masculino-de-algodão-demon-slayer-preta.png",
+    "aiImage": "ClothesIA/camiseta-comfort-masculino-de-algodão-demon-slayer-preta-ia.png",
+    "category": "Conjuntos",
+    "gender": "masculino"
+  },
+  {
+    "id": "roupa-3",
+    "name": "Conjunto listrado com brasão",
+    "displayImage": "Clothes/camiseta-de-algodão-manga-curta-oversized-gorillaz-preto.png",
+    "aiImage": "ClothesIA/camiseta-de-algodão-manga-curta-oversized-gorillaz-preto-ia.png",
+    "category": "Conjuntos",
+    "gender": "masculino"
+  },
+  {
+    "id": "roupa-4",
+    "name": "Conjunto redondo dourado",
+    "displayImage": "Clothes/camiseta-de-algodão-peruano-bold-manga-curta-marrom.png",
+    "aiImage": "ClothesIA/camiseta-de-algodão-peruano-bold-manga-curta-marrom-ia.png",
+    "category": "Conjuntos",
+    "gender": "masculino"
+  },
+  {
+    "id": "roupa-5",
+    "name": "Conjunto animal marrom",
+    "displayImage": "Clothes/camiseta-masculina-as-tartarugas-ninjas-off-white.png",
+    "aiImage": "ClothesIA/camiseta-masculina-as-tartarugas-ninjas-off-white-ia.png",
+    "category": "Conjuntos",
+    "gender": "masculino"
+  },
+  {
+    "id": "roupa-6",
+    "name": "Conjunto decote mostarda",
+    "displayImage": "Clothes/camiseta-masculina-manga-curta-stitch-off-white.png",
+    "aiImage": "ClothesIA/camiseta-masculina-manga-curta-stitch-off-white-ia.png",
+    "category": "Conjuntos",
+    "gender": "masculino"
+  },
+  {
+    "id": "roupa-7",
+    "name": "Conjunto bordado verde",
+    "displayImage": "Clothes/regata-básica-canelada-preta.png",
+    "aiImage": "ClothesIA/regata-básica-canelada-preta-ia.png",
+    "category": "Conjuntos",
+    "gender": "masculino"
+  }, 
+    {
+    "id": "roupa-8",
+    "name": "Conjunto reto com fivelas",
+    "displayImage": "Clothes/camiseta-baby-tee-feminina-de-algodão-peruano-mindset-branca.png",
+    "aiImage": "ClothesIA/camiseta-baby-tee-feminina-de-algodão-peruano-mindset-branca-ia.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+  {
+    "id": "roupa-9",
+    "name": "Conjunto Cigarrete Marrom",
+    "displayImage": "Clothes/camiseta-de-algodão-floral-off-white.png",
+    "aiImage": "ClothesIA/camiseta-de-algodão-floral-off-white-ia.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+  {
+    "id": "roupa-10",
+    "name": "Conjunto listrado com brasão",
+    "displayImage": "Clothes/regata-de-algodão-halterneck-alongada-off-white.png",
+    "aiImage": "ClothesIA/regata-de-algodão-halterneck-alongada-off-white-ia.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+  {
+    "id": "roupa-11",
+    "name": "Conjunto redondo dourado",
+    "displayImage": "Clothes/vestido-feminino-de-viscose-decote-v-folhagem-bege.png",
+    "aiImage": "ClothesIA/vestido-feminino-de-viscose-decote-v-folhagem-bege-ia.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+  {
+    "id": "roupa-12",
+    "name": "Conjunto animal marrom",
+    "displayImage": "Clothes/vestido-longo-de-tule-animal-print-com-franzido-bege.png",
+    "aiImage": "ClothesIA/vestido-longo-de-tule-animal-print-com-franzido-bege-ia.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+  {
+    "id": "roupa-13",
+    "name": "Conjunto decote mostarda",
+    "displayImage": "Clothes/vestido-longo-feminino-de-viscose-poá-bege.png",
+    "aiImage": "ClothesIA/vestido-longo-feminino-de-viscose-poá-bege-ia.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+  {
+    "id": "roupa-14",
+    "name": "Conjunto bordado verde",
+    "displayImage": "Clothes/vestido-midi-de-algodão-decote-v-azul.png",
+    "aiImage": "ClothesIA/vestido-midi-de-algodão-decote-v-azul-ia.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  }
+]

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Ktirio AI Lab</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <script>
+    // Silencia warnings específicos do TensorFlow ANTES de carregar as bibliotecas
+    const originalWarn = console.warn;
+    const originalLog = console.log;
+    const originalError = console.error;
+
+    // Função auxiliar para verificar se deve suprimir a mensagem
+    const shouldSuppress = (args) => {
+      const msg = String(args[0] || '').toLowerCase();
+      return msg.includes('kernel') ||
+        msg.includes('already registered') ||
+        msg.includes('already been set') ||
+        msg.includes('overwriting');
+    };
+
+    console.warn = function (...args) {
+      if (!shouldSuppress(args)) {
+        originalWarn.apply(console, args);
+      }
+    };
+
+    console.log = function (...args) {
+      if (!shouldSuppress(args)) {
+        originalLog.apply(console, args);
+      }
+    };
+
+    console.error = function (...args) {
+      if (!shouldSuppress(args)) {
+        originalError.apply(console, args);
+      }
+    };
+  </script>
+
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-LPV8HY4JPQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-LPV8HY4JPQ');
+  </script>
+
+  <!-- TensorFlow.js -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.11.0/dist/tf.min.js"></script>
+
+  <!-- Face-API.js (vai usar o TensorFlow.js acima) -->
+  <script src="https://cdn.jsdelivr.net/npm/@vladmandic/face-api@1.7.13/dist/face-api.min.js"></script>
+</head>
+
+<body>
+  <div id="app"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

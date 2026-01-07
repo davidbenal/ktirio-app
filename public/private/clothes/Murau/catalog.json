@@ -1,0 +1,42 @@
+[
+  {
+    "id": "roupa-1",
+    "name": "Saia Algodão Cordonê Flower Bege",
+    "displayImage": "Clothes/saia-alg-cordone-flowerbege.png",
+    "aiImage": "ClothesIA/saia-alg-cordone-flowerbege.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+  {
+    "id": "roupa-2",
+    "name": "Saia Bico Godê Flower Black",
+    "displayImage": "Clothes/saia-bico-gode-flowe-preto.png",
+    "aiImage": "ClothesIA/saia-bico-gode-flowe-preto.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+  {
+    "id": "roupa-3",
+    "name": "Saia Franja Preta",
+    "displayImage": "Clothes/saia-preta.png",
+    "aiImage": "ClothesIA/saia-preta.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+  {
+    "id": "roupa-4",
+    "name": "Saia Stripes P & B",
+    "displayImage": "Clothes/saia-stripes-p-b-preto-off-white.png",
+    "aiImage": "ClothesIA/saia-stripes-p-b-preto-off-white.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  },
+    {
+    "id": "roupa-5",
+    "name": "Top Ruffles Cordonês Verde Sage",
+    "displayImage": "Clothes/top-ruffles-cordones-verde-sage.png",
+    "aiImage": "ClothesIA/top-ruffles-cordones-verde-sage.png",
+    "category": "Conjuntos",
+    "gender": "feminino"
+  }
+]

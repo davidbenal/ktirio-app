@@ -1,0 +1,26 @@
+[
+  {
+    "id": "earring-001",
+    "name": "Brinco Daisy Metal Dourado",
+    "displayImage": "brinco-daisy-metal-dourado.png",
+    "subcategory": "earrings"
+  },
+  {
+    "id": "necklace-001",
+    "name": "Colar Daisy Metal Dourado",
+    "displayImage": "colar-daisy-metal-dourado.png",
+    "subcategory": "necklaces"
+  },
+  {
+    "id": "necklace-002",
+    "name": "Colar Escapulario Pirarucu P Dourado",
+    "displayImage": "colar-escapulario-pirarucu-p-dourado.png",
+    "subcategory": "necklaces"
+  },
+  {
+    "id": "necklace-003",
+    "name": "Colar Spine Part Cinza",
+    "displayImage": "colar-spine-part-cinza.png",
+    "subcategory": "necklaces"
+  }
+]

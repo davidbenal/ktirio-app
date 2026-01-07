@@ -1,0 +1,44 @@
+[
+  {
+    "id": "jewelry-001",
+    "name": "Colar Chiquita Bacana",
+    "displayImage": "colar-chiquita-bacana.png",
+    "brand": "Santa Micanga",
+    "subcategory": "necklaces"
+  },
+  {
+    "id": "jewelry-002",
+    "name": "Colar Universo",
+    "displayImage": "colar-universo.png",
+    "brand": "Santa Micanga",
+    "subcategory": "necklaces"
+  },
+  {
+    "id": "jewelry-003",
+    "name": "Brinco Bananeira",
+    "displayImage": "brinco-bananeira.png",
+    "brand": "Santa Micanga",
+    "subcategory": "earrings"
+  },
+  {
+    "id": "jewelry-004",
+    "name": "Brinco Explode Coração",
+    "displayImage": "brinco-explode-coração.png",
+    "brand": "Santa Micanga",
+    "subcategory": "earrings"
+  },
+  {
+    "id": "jewelry-005",
+    "name": "Anel Barbarela",
+    "displayImage": "anel-barbarela.png",
+    "brand": "Santa Micanga",
+    "subcategory": "rings"
+  },
+  {
+    "id": "jewelry-006",
+    "name": "Anel Fênix",
+    "displayImage": "anel-fenix.png",
+    "brand": "Santa Micanga",
+    "subcategory": "rings"
+  }
+]

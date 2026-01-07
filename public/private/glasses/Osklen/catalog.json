@@ -1,0 +1,26 @@
+[
+  {
+    "id": "glasses-001",
+    "name": "Osklen Ipanema IX Amarelo",
+    "displayImage": "oculos-osklen-ipanema-ix-amarelo.png",
+    "category": "Ipanema",
+    "gender": "unissex",
+    "measurements": {
+      "aro": 52,
+      "ponte": 18,
+      "haste": 145
+    }
+  },
+  {
+    "id": "glasses-002",
+    "name": "Osklen Ipanema VIII Caqui",
+    "displayImage": "oculos-osklen-ipanema-viii-caqui.png",
+    "category": "Ipanema",
+    "gender": "unissex",
+    "measurements": {
+      "aro": 52,
+      "ponte": 18,
+      "haste": 145
+    }
+  }
+]

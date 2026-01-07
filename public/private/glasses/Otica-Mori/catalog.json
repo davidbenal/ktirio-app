@@ -1,0 +1,46 @@
+[
+  {
+    "id": "glasses-001",
+    "name": "Oculos de Sol Ray-Ban",
+    "displayImage": "oculos-de-sol-ray-ban.png",
+    "brand": "Otica Mori",
+    "measurements": {
+      "aro": 54,
+      "ponte": 18,
+      "haste": 145
+    }
+  },
+  {
+    "id": "glasses-002",
+    "name": "Oculos de Sol Dolce Gabbana",
+    "displayImage": "oculos-de-sol-dolce-gabbana.png",
+    "brand": "Otica Mori",
+    "measurements": {
+      "aro": 54,
+      "ponte": 18,
+      "haste": 145
+    }
+  },
+  {
+    "id": "glasses-003",
+    "name": "Oculos de Sol Ermenegildo Zegna",
+    "displayImage": "oculos-de-sol-ermenegildo-zegna.png",
+    "brand": "Otica Mori",
+    "measurements": {
+      "aro": 50,
+      "ponte": 22,
+      "haste": 145
+    }
+  },
+  {
+    "id": "glasses-004",
+    "name": "Oculos de Sol Ermenegildo Zegna",
+    "displayImage": "oculos-de-sol-ermenegildo-zegna-1.png",
+    "brand": "Otica Mori",
+    "measurements": {
+      "aro": 47,
+      "ponte": 23,
+      "haste": 145
+    }
+  }
+]
